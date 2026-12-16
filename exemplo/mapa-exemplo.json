@@ -1,0 +1,107 @@
+{
+  "mapa": "Mapa do bairro das figueiras",
+  "lugares": [
+    {
+      "nome": "Praça da figueira",
+      "categoria": "praça",
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "avaliacao": 4.8,
+      "contribuicoes": 32
+    },
+    {
+      "nome": "Biblioteca comunitária",
+      "categoria": "cultura",
+      "lat": -23.5489,
+      "lon": -46.631,
+      "avaliacao": 4.9,
+      "contribuicoes": 27
+    },
+    {
+      "nome": "Horta da esquina",
+      "categoria": "verde",
+      "lat": -23.5521,
+      "lon": -46.636,
+      "avaliacao": 4.7,
+      "contribuicoes": 21
+    },
+    {
+      "nome": "Feira de sábado",
+      "categoria": "comércio",
+      "lat": -23.5498,
+      "lon": -46.6385,
+      "avaliacao": 4.5,
+      "contribuicoes": 18
+    },
+    {
+      "nome": "Ponto de coleta seletiva",
+      "categoria": "verde",
+      "lat": -23.5533,
+      "lon": -46.6302,
+      "avaliacao": 4.2,
+      "contribuicoes": 9
+    },
+    {
+      "nome": "Quadra poliesportiva",
+      "categoria": "esporte",
+      "lat": -23.5468,
+      "lon": -46.6355,
+      "avaliacao": 4.4,
+      "contribuicoes": 15
+    },
+    {
+      "nome": "Padaria do seu antonio",
+      "categoria": "comércio",
+      "lat": -23.5512,
+      "lon": -46.6295,
+      "avaliacao": 4.9,
+      "contribuicoes": 24
+    },
+    {
+      "nome": "Galpão da associação",
+      "categoria": "cultura",
+      "lat": -23.554,
+      "lon": -46.6348,
+      "avaliacao": 4.1,
+      "contribuicoes": 11,
+      "nota": "Chave com a associação (token=exemplo-secreto-7)"
+    },
+    {
+      "nome": "Mirante do córrego",
+      "categoria": "verde",
+      "lat": -23.5455,
+      "lon": -46.6288,
+      "avaliacao": 4.6,
+      "contribuicoes": 13
+    },
+    {
+      "nome": "Escola municipal",
+      "categoria": "educação",
+      "lat": -23.5528,
+      "lon": -46.6279,
+      "avaliacao": 4.3,
+      "contribuicoes": 16
+    }
+  ],
+  "rotas": [
+    {
+      "nome": "Caminhada do sábado",
+      "pontos": [
+        "Praça da figueira",
+        "Horta da esquina",
+        "Feira de sábado",
+        "Quadra poliesportiva",
+        "Biblioteca comunitária"
+      ]
+    },
+    {
+      "nome": "Rota verde",
+      "pontos": [
+        "Mirante do córrego",
+        "Praça da figueira",
+        "Ponto de coleta seletiva",
+        "Galpão da associação"
+      ]
+    }
+  ]
+}
